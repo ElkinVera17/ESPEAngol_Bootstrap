@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESPEMarket</title>
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/ESPEMarket.css">
+    <link rel="icon" href="../img/ESPEMarket/tienda_blanca.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 id="titulo">ESPE Market</h1>
+    </header>
+
+    <figure>
+        <img src="../img/espe.png" alt="Logo Espe" width="200" height="100">
+        <figcaption>Universidad de las Fuerzas Armadas Espe</figcaption>
+    </figure>
+
+    <nav>
+        <a href="../Principal/Angola.html"><i class="fa-solid fa-house"></i> Página Principal</a>
+        <a href="../pages/ESPEAcademic.html"><i class="fa-solid fa-graduation-cap"></i> Académico</a>
+        <a href="../pages/ESPEDeportes.html"><i class="fa-solid fa-futbol"></i> Deportes</a>
+        <a href="#"><i class="fa-solid fa-cart-shopping"></i> Market</a>
+        <a href="../pages/ESPEMembers.html"><i class="fa-solid fa-users"></i> Members</a>
+        <a href="../index.html"><i class="fa-solid fa-sign-out-alt"></i> Salir</a>
+    </nav>
+
+    <main>
+
+        <aside class="bienvenida-market">
+            <h2>Bienvenido a ESPEMarket</h2>
+            <i class="fa-solid fa-cart-shopping fa-3x"></i>
+            <p>Compra y vende productos de la universidad. ¡Sé un emprendedor!</p>
+        </aside>
+
+        <!-- Buscador -->
+        <section class="buscador-market">
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Buscar Productos</legend>
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria" name="Categoria">
+                        <option value="1">Comida</option>
+                        <option value="2">Libros</option>
+                        <option value="3">Tecnología</option>
+                        <option value="4">Ropa</option>
+                        <option value="5">Servicios</option>
+                    </select>
+                    <br><br>
+                    <label for="precio">Precio Máximo:</label>
+                    <input type="number" id="precio" name="Precio" placeholder="Precio máximo">
+                    <br><br>
+                    <label for="producto">Producto:</label>
+                    <input type="text" id="producto" name="Producto" placeholder="Nombre del producto">
+                    <br><br>
+                    <button type="submit">Buscar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Lista de productos -->
+        <section class="productos-market">
+            <h2>Productos destacados</h2>
+            <div class="cards-productos">
+
+                <article class="card-producto">
+                    <div class="card-imagen" style="background-image: url('../img/ESPEMarket/dulces.jpg');"></div>
+                    <div class="card-info">
+                        <h3>Venta de Dulces Artesanales</h3>
+                        <p>Por: Juan Pérez</p>
+                        <p class="precio">$1.50</p>
+                        <p class="likes"><i class="fa-solid fa-heart"></i> 145</p>
+                        <a href="#" class="btn-carrito">Añadir al carrito</a>
+                    </div>
+                </article>
+
+                <article class="card-producto">
+                    <div class="card-imagen" style="background-image: url('../img/ESPEMarket/Libro_Ingles.jpg');"></div>
+                    <div class="card-info">
+                        <h3>Libros de Inglés</h3>
+                        <p>Por: María García</p>
+                        <p class="precio">$12.00</p>
+                        <p class="likes"><i class="fa-solid fa-heart"></i> 89</p>
+                        <a href="#" class="btn-carrito">Añadir al carrito</a>
+                    </div>
+                </article>
+
+                <article class="card-producto">
+                    <div class="card-imagen" style="background-image: url('../img/ESPEMarket/maquillaje.webp');"></div>
+                    <div class="card-info">
+                        <h3>Maquillaje Premium</h3>
+                        <p>Por: Carlos Ruiz</p>
+                        <p class="precio">$5.00</p>
+                        <p class="likes"><i class="fa-solid fa-heart"></i> 45</p>
+                        <a href="#" class="btn-carrito">Añadir al carrito</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Publicar producto -->
+        <section class="publicar-market">
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Publicar Producto</legend>
+                    <label for="nuevoProducto">Producto:</label>
+                    <input type="text" id="nuevoProducto" name="NuevoProducto" placeholder="Nombre del producto">
+                    <br><br>
+                    <label for="nuevaCategoria">Categoría:</label>
+                    <select id="nuevaCategoria" name="NuevaCategoria">
+                        <option value="1">Comida</option>
+                        <option value="2">Libros</option>
+                        <option value="3">Tecnología</option>
+                        <option value="4">Ropa</option>
+                        <option value="5">Servicios</option>
+                    </select>
+                    <br><br>
+                    <label for="nuevoPrecio">Precio:</label>
+                    <input type="number" id="nuevoPrecio" name="NuevoPrecio" placeholder="Precio">
+                    <br><br>
+                    <label for="descripcion">Descripción:</label>
+                    <textarea id="descripcion" name="Descripcion" placeholder="Descripción del producto"></textarea>
+                    <br><br>
+                    <label for="imagen">Imagen:</label>
+                    <input type="file" id="imagen" name="Imagen">
+                    <br><br>
+                    <button type="submit">Publicar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Productos más vendidos (galería simple) -->
+        <section class="top-productos">
+            <h3>Productos más vendidos</h3>
+            <div class="galeria-productos">
+                <img src="../img/ESPEMarket/Libro_Ingles.jpg" alt="Libros de Inglés">
+                <img src="../img/ESPEMarket/maquillaje.webp" alt="Maquillaje Premium">
+                <img src="../img/ESPEMarket/Dulces.jpg" alt="Dulces">
+                <img src="../img/ESPEMarket/chocho.jpg" alt="Chochos">
+                <img src="../img/ESPEMarket/HotDog.jpg" alt="Hot Dog">
+                <img src="../img/ESPEMarket/buso.webp" alt="Busos">
+            </div>
+        </section>
+
+    </main>
+
+    <a href="#" class="arriba"><i class="fa-solid fa-arrow-up"></i></a>
+
+
+    <footer>
+        <p>&copy; 2026 Espe. Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+</html>

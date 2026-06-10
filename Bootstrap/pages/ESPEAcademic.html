@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESPEAcademic</title>
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/ESPEAcademic.css">
+    <link rel="icon" href="../img/ESPEAcademic/Libro.ico" type="image/x-icon">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ESPE Académico</h1>
+    </header>
+
+    <figure>
+        <img src="../img/espe.png" alt="Logo Espe" width="200" height="100">
+        <figcaption>Universidad de las Fuerzas Armadas Espe</figcaption>
+    </figure>
+
+    <nav>
+        <a href="../Principal/Angola.html"><i class="fa-solid fa-house"></i> Página Principal</a>
+        <a href="#"><i class="fa-solid fa-graduation-cap"></i> Académico</a>
+        <a href="../pages/ESPEDeportes.html"><i class="fa-solid fa-futbol"></i> Deportes</a>
+        <a href="../pages/ESPEMarket.html"><i class="fa-solid fa-cart-shopping"></i> Market</a>
+        <a href="../pages/ESPEMembers.html"><i class="fa-solid fa-users"></i> Members</a>
+        <a href="../index.html"><i class="fa-solid fa-sign-out-alt"></i> Salir</a>
+    </nav>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Bienvenido a ESPEAcademic</h2>
+            <i class="fa-solid fa-graduation-cap fa-3x"></i>
+            <p>Puedes probar tus conocimientos con exámenes pasados y aprender más</p>
+        </section>
+
+        <details class="info-details">
+            <summary>Beneficios de usar ESPEAcademic</summary>
+            <p>Conocer tu pasado académico es la clave para dominar tu futuro, piensa que las pruebas anteriores son hechas por el mismo ingeniero para el mismo tema</p>
+        </details>
+
+        <section class="search-section">
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Buscador</legend>
+                    <label for="carrera">Carrera:</label>
+                    <select id="carrera" name="Carrera">
+                        <option value="1">ITIN</option>
+                        <option value="2">Agropecuaria</option>
+                        <option value="3">Biotecnologia</option>
+                    </select>
+                    <br><br>
+                    <label for="nivel">Nivel:</label>
+                    <input type="number" id="nivel" name="Semestre" min="1" placeholder="Semestre">
+                    <br><br>
+                    <label for="materia">Materia:</label>
+                    <select id="materia" name="Materia">
+                        <option value="1">EDO</option>
+                        <option value="2">POO</option>
+                        <option value="3">Calculo</option>
+                        <option value="4">Fisica</option>
+                        <option value="5">Computación digital</option>
+                        <option value="6">Liderazgo</option>
+                    </select>
+                    <br><br>
+                    <label for="profesor">Profesor:</label>
+                    <input type="text" id="profesor" name="Profesor" placeholder="Nombre del profesor">
+                    <br><br>
+                    <button type="submit">Buscar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <h2>Documentos disponibles</h2>
+        <div class="cards-container">
+
+            <article class="card">
+                <img src="../img/ESPEAcademic/pdf.png" alt="Documento PDF" width="80" height="80">
+                <h3>Examen Parcial - Cálculo Diferencial</h3>
+                <p>Matemáticas | Fecha: 2025-11 | 234 descargas</p>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.5/5.0</p>
+                <a href="../Confirmación/Pdf_Descargado.html" class="btn-download">Descargar</a>
+            </article>
+
+            <article class="card">
+                <img src="../img/ESPEAcademic/pdf.png" alt="Documento PDF" width="80" height="80">
+                <h3>Proyecto Final - Desarrollo Web</h3>
+                <p>Programación | Fecha: 2025-12 | 189 descargas</p>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.8/5.0</p>
+                <a href="../Confirmación/Pdf_Descargado.html" class="btn-download">Descargar</a>
+            </article>
+
+            <article class="card">
+                <img src="../img/ESPEAcademic/pdf.png" alt="Documento PDF" width="80" height="80">
+                <h3>Examen Final - Física I</h3>
+                <p>Física | Fecha: 2025-10 | 312 descargas</p>
+                <p class="rating"><i class="fa-solid fa-star"></i> 4.2/5.0</p>
+                <a href="#" class="btn-download">Descargar</a>
+            </article>
+        </div>
+
+        <section class="upload-section">
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Nuevo Archivo</legend>
+                    <label for="carrera2">Carrera:</label>
+                    <select id="carrera2" name="Carrera">
+                        <option value="1">ITIN</option>
+                        <option value="2">Agropecuaria</option>
+                        <option value="3">Biotecnologia</option>
+                    </select>
+                    <br><br>
+                    <label for="nivel2">Nivel:</label>
+                    <input type="number" id="nivel2" name="Semestre" max="8" min="1" placeholder="Semestre">
+                    <br><br>
+                    <label for="materia2">Materia:</label>
+                    <select id="materia2" name="Materia">
+                        <option value="1">EDO</option>
+                        <option value="2">POO</option>
+                        <option value="3">Calculo</option>
+                        <option value="4">Fisica</option>
+                        <option value="5">Computación digital</option>
+                        <option value="6">Liderazgo</option>
+                    </select>
+                    <br><br>
+                    <label for="profesor2">Profesor:</label>
+                    <input type="text" id="profesor2" name="Profesor" placeholder="Nombre del profesor">
+                    <br><br>
+                    <label for="archivo">Archivo:</label>
+                    <input type="file" id="archivo" name="Archivo">
+                    <br><br>
+                    <button type="submit">Subir</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Espe. Todos los derechos reservados</p>
+    </footer>
+
+    <a href="#" class="arriba"><i class="fa-solid fa-arrow-up"></i></a>
+
+</body>
+
+</html>
